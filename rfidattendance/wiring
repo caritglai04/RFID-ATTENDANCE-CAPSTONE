@@ -1,0 +1,35 @@
+/*
+ * 
+ * Wiring:
+ * RC522 -> NodeMCU:
+ *   SDA  -> D2 (GPIO4)
+ *   SCK  -> D5 (GPIO14)
+ *   MOSI -> D7 (GPIO13)
+ *   MISO -> D6 (GPIO12)
+ *   RST  -> D1 (GPIO5)
+ *   3.3V -> 3.3V
+ *   GND  -> GND
+ *
+ * LCD (I2C) -> NodeMCU:
+ *   SDA -> D3 (GPIO0)
+ *   SCL -> D4 (GPIO2)
+ *   VCC -> 3.3V / 5V
+ *   GND -> GND
+ *
+ * Buzzer -> NodeMCU:
+ *   VCC -> 3V3
+ *   GND -> GND
+ *   I/O -> D0 (GPIO16)
+ *
+ * NOTE: D0 is HIGH by default on boot
+ * So we use INVERTED logic:
+ *   HIGH = buzzer OFF
+ *   LOW  = buzzer ON
+ *
+ * Libraries Required:
+ *   - MFRC522 by GithubCommunity
+ *   - LiquidCrystal_I2C by Frank de Brabander
+ *   - ESP8266WiFi (built-in)
+ *   - ESP8266HTTPClient (built-in)
+ *   - ArduinoJson by Benoit Blanchon
+ */
